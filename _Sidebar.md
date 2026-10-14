@@ -1,36 +1,36 @@
 # Proxirae
 
-**Language:** [[Home|English]] · [[Home-ru-RU|Русский]]
+**Язык:** [[English|Home]] · [[Русский|Home-ru-RU]]
 
 ---
 
-- ⌂ [[Home|Home]]
-- ↗ [[Quickstart|Quickstart]]
+- ⌂ [[Главная|Home-ru-RU]]
+- ↗ [[Быстрый старт|Quickstart-ru-RU]]
 
 ---
 
 <details>
-<summary>Architecture</summary>
+<summary>Архитектура</summary>
 
-- [[Architecture#overview|Overview]]
-- [[Architecture#desktop-client|Desktop Client]]
-- [[Architecture#network-engine|Network Engine]]
-- [[Architecture#inter-process-communication|Inter-process Communication]]
+- [[Обзор|Architecture-ru-RU#обзор]]
+- [[Настольное приложение|Architecture-ru-RU#настольное-приложение]]
+- [[Сетевое ядро|Architecture-ru-RU#сетевое-ядро]]
+- [[Межпроцессное взаимодействие|Architecture-ru-RU#межпроцессное-взаимодействие]]
 
 </details>
 
 <details>
-<summary>Development</summary>
+<summary>Разработка</summary>
 
-- [[Development|Overview]]
-- [[Development#getting-started|Getting Started]]
-  - [[Development#environment|Environment]]
-  - [[Development#dependencies|Dependencies]]
-  - [[Development#build|Build]]
-- [[Development#conventions|Conventions]]
-- [[Development#publishing|Publishing]]
+- [[Обзор|Development-ru-RU]]
+- [[Подготовка к разработке|Development-ru-RU#подготовка-к-разработке]]
+  - [[Среда разработки|Development-ru-RU#среда-разработки]]
+  - [[Зависимости|Development-ru-RU#зависимости]]
+  - [[Сборка|Development-ru-RU#сборка]]
+- [[Соглашения по коду|Development-ru-RU#соглашения-по-коду]]
+- [[Публикация релизов|Development-ru-RU#публикация-релизов]]
 
 </details>
 
-- § [[Credits|Credits]]
-- § [[Licenses|Licenses]]
+- § [[Благодарности|Credits-ru-RU]]
+- § [[Лицензии|Licenses-ru-RU]]
