@@ -50,9 +50,9 @@ The **transport protocol** determines which type of traffic the rule applies to:
 
 The **action** determines how Proxirae handles matching traffic:
 
-- **Direct** — route traffic directly, bypassing the proxy.
-- **Block** — block the traffic.
-- **Proxy** — route traffic through the selected proxy server. Available proxy actions are generated from the configured proxy servers.
+- **Direct** – route traffic directly, bypassing the proxy.
+- **Block** – block the traffic.
+- **Proxy** – route traffic through the selected proxy server. Available proxy actions are generated from the configured proxy servers.
 
 After configuring the conditions and transport settings, make sure the rule is enabled and save it.
 

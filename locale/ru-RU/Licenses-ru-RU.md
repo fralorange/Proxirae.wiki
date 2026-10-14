@@ -1,11 +1,11 @@
-# Licenses
+# Лицензии
 
 ## Proxirae
 
-Proxirae is distributed under the license specified in the [`LICENSE`](https://github.com/fralorange/Proxirae/blob/master/LICENSE) file in the project repository.
+Proxirae распространяется на условиях лицензии, указанной в файле [`LICENSE`](https://github.com/fralorange/Proxirae/blob/master/LICENSE) в репозитории проекта.
 
-## Third-Party Components
+## Сторонние компоненты
 
-License texts, copyright notices, and other licensing information for third-party libraries and packages used by Proxirae are provided in [`THIRD-PARTY-NOTICES`](https://github.com/fralorange/Proxirae/blob/master/THIRD-PARTY-NOTICES).
+Тексты лицензий, уведомления об авторских правах и другая лицензионная информация для сторонних библиотек и пакетов, используемых в Proxirae, приведены в файле [`THIRD-PARTY-NOTICES`](https://github.com/fralorange/Proxirae/blob/master/THIRD-PARTY-NOTICES).
 
-For information about third-party icons used in the project, see [Credits](Credits).
+Информацию о сторонних значках, используемых в проекте, см. в разделе [[Благодарности|Credits-ru-RU]].
